@@ -1,0 +1,19 @@
+{
+  "schema_version": "helmer.study/1.0",
+  "title": "Battery deployment Delphi pilot",
+  "question": "What should we plan for utility-scale battery deployment in 2030?",
+  "context": "Illustrative study only. Estimate installed capacity relative to a baseline of 100 GW in 2025.",
+  "panel_rationale": "Synthetic engineering, policy, market, and operations perspectives for exercising the workflow.",
+  "source": "synthetic",
+  "protocol": {"min_rounds": 2, "max_rounds": 3, "min_experts": 3, "min_response_rate": 0.75, "agreement_fraction": 0.75},
+  "experts": [
+    {"id": "e1", "name": "Engineering pilot", "expertise": "Battery engineering and manufacturing constraints"},
+    {"id": "e2", "name": "Policy pilot", "expertise": "Energy policy and permitting"},
+    {"id": "e3", "name": "Market pilot", "expertise": "Electricity markets and project finance"},
+    {"id": "e4", "name": "Operations pilot", "expertise": "Grid operations and interconnection"}
+  ],
+  "items": [
+    {"id": "capacity", "text": "What will installed utility-scale battery capacity be in 2030?", "kind": "numeric", "unit": "GW", "lower": 0, "upper": 2000, "consensus_iqr": 50, "agreement_tolerance": 50, "stability_tolerance": 20},
+    {"id": "priority", "text": "How high a priority should interconnection reform receive? (1 = lowest; 9 = highest)", "kind": "rating", "unit": "1–9 rating", "lower": 1, "upper": 9, "consensus_iqr": 1, "agreement_tolerance": 1, "stability_tolerance": 1}
+  ]
+}

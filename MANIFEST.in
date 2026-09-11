@@ -1,0 +1,6 @@
+include LICENSE README.md
+recursive-include docs *.md *.png
+recursive-include examples *.py
+recursive-include tests *.py
+recursive-include helmer/data *.json
+recursive-include helmer/docs_content *.md
