@@ -12,7 +12,7 @@ scales through a Python API and a JSON-first command line.
 
 Named for Olaf Helmer, one of the developers of the Delphi method.
 
-Planning a study with Helmer? Read the [workflow guide](helmer/docs_content/workflow.md) before drafting the plan. It is available before installation.
+Run `helmer guide` for the workflow and `helmer next` in the project directory for the next step. The [workflow guide](helmer/docs_content/workflow.md) is also available before installation.
 
 ## Start here
 
